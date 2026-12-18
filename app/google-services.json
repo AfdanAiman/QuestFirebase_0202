@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "603821456341",
+    "project_id": "praktikum12-a9dfb",
+    "storage_bucket": "praktikum12-a9dfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603821456341:android:34c8008752e9e91bed9b5c",
+        "android_client_info": {
+          "package_name": "com.example.praktikum12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU3ogUz1jifJOuhkN9omWAB1HxQpKhFr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
