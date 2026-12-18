@@ -21,7 +21,7 @@ class FirebaseRepositorySiswa : RepositorySiswa {
         return try {
             collection.get().await().documents.map { doc ->
                 Siswa(
-                    id = doc.getLong("id") ?: 0L,
+                    id = doc.getLong("id")?.toLong() ?: 0L,
                     nama = doc.getString("nama") ?: "",
                     alamat = doc.getString("alamat") ?: "",
                     telpon = doc.getString("telpon") ?: ""
@@ -31,6 +31,7 @@ class FirebaseRepositorySiswa : RepositorySiswa {
             emptyList()
         }
     }
+
     override suspend fun postDataSiswa(siswa: Siswa) {
         val docRef = if (siswa.id == 0L) collection.document() else collection.document(siswa.id.toString())
         val data = hashMapOf(
@@ -76,5 +77,4 @@ class FirebaseRepositorySiswa : RepositorySiswa {
         val docId = docQuery.documents.firstOrNull()?.id ?: return
         collection.document(docId).delete().await()
     }
-
 }
