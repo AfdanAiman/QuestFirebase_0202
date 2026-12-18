@@ -9,7 +9,7 @@ import com.example.praktikum12.modeldata.UIStateSiswa
 import com.example.praktikum12.modeldata.toDataSiswa
 import com.example.praktikum12.repositori.RepositorySiswa
 
-class EntryViewModel(private val repositorySiswa: RepositorySiswa) : ViewModel() {
+class EntryViewModel(private val repositorySiswa: RepositorySiswa): ViewModel() {
     var uiStateSiswa by mutableStateOf(UIStateSiswa())
         private set
 
@@ -21,10 +21,8 @@ class EntryViewModel(private val repositorySiswa: RepositorySiswa) : ViewModel()
     }
 
     fun updateUiState(detailSiswa: DetailSiswa) {
-        uiStateSiswa = UIStateSiswa(
-            detailSiswa = detailSiswa,
-            isEntryValid = validasiInput(detailSiswa)
-        )
+        uiStateSiswa =
+            UIStateSiswa(detailSiswa = detailSiswa, isEntryValid = validasiInput(detailSiswa))
     }
 
     /* Fungsi untuk menyimpan data yang di-entry */
