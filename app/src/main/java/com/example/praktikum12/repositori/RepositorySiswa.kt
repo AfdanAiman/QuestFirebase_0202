@@ -13,3 +13,4 @@ interface RepositorySiswa {
     suspend fun hapusSatuSiswa(id: Long)
 }
 
+class FirebaseRepositorySiswa : RepositorySiswa {}
