@@ -109,7 +109,6 @@ fun HomeBody(
         }
     }
 }
-
 @Composable
 fun LoadingScreen(modifier: Modifier = Modifier) {
     Image(
@@ -132,10 +131,10 @@ fun ErrorScreen(retryAction: () -> Unit, modifier: Modifier = Modifier) {
         }
     }
 }
-
 @Composable
 fun DaftarSiswa(
-    itemSiswa: List<Siswa>,
+    itemSiswa : List<Siswa>,
+    //edit 2.1 : tambahkab parameter onSiswaClick
     onSiswaClick: (Siswa) -> Unit,
     modifier: Modifier = Modifier
 ) {
