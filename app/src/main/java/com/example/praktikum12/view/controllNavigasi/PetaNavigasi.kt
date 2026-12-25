@@ -13,6 +13,7 @@ import com.example.praktikum12.view.EditSiswaScreen
 import com.example.praktikum12.view.EntrySiswaScreen
 import com.example.praktikum12.view.HomeScreen
 import com.example.praktikum12.view.route.DestinasiDetail
+import com.example.praktikum12.view.route.DestinasiEdit
 import com.example.praktikum12.view.route.DestinasiEntry
 import com.example.praktikum12.view.route.DestinasiHome
 
