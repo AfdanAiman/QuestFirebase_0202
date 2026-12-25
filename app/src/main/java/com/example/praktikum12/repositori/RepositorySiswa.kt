@@ -1,6 +1,5 @@
 package com.example.praktikum12.repositori
 
-
 import com.example.praktikum12.modeldata.Siswa
 import com.google.firebase.firestore.FirebaseFirestore
 import kotlinx.coroutines.tasks.await
@@ -12,7 +11,6 @@ interface RepositorySiswa {
     suspend fun editSatuSiswa(id: Long, siswa: Siswa)
     suspend fun hapusSatuSiswa(id: Long)
 }
-
 class FirebaseRepositorySiswa : RepositorySiswa {
     private val db = FirebaseFirestore.getInstance()
     private val collection = db.collection("siswa")
@@ -55,6 +53,7 @@ class FirebaseRepositorySiswa : RepositorySiswa {
                 )
             }
         } catch (e: Exception) {
+            println("Gagal baca data siswa : ${e.message}")
             null
         }
     }
